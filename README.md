@@ -1,3 +1,3 @@
 # Datascience-
 This is my first hit repository <br>
-author - jyoti padole 
+author - jyoti padole (Datascience)
